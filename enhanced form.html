@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enhanced Form</title>
+</head>
+<body>
+  <header>
+    <h1>Enhanced Form Assignment</h1>
+    <nav>
+      <ul>
+        <li><a href="#info">Information</a></li>
+        <li><a href="#table">Table</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#form">Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section with a List -->
+    <section id="info">
+      <h2>Why Use HTML5 Forms?</h2>
+      <ol>
+        <li>They provide built-in validation.</li>
+        <li>They improve accessibility.</li>
+        <li>They support modern input types like date, email, and number.</li>
+      </ol>
+    </section>
+
+    <!-- Section with a Table -->
+    <section id="table">
+      <h2>Sample Data Table</h2>
+      <table border="1" cellpadding="8">
+        <thead>
+          <tr>
+            <th>Field</th>
+            <th>Example Input</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Email</td>
+            <td>user@example.com</td>
+          </tr>
+          <tr>
+            <td>Date of Birth</td>
+            <td>1995-08-15</td>
+          </tr>
+          <tr>
+            <td>Phone Number</td>
+            <td>+254700000000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Section with Media -->
+    <section id="media">
+      <h2>Embedded Media</h2>
+      <figure>
+        <img src="WIN_20240422_06_42_28_Pro.jpg" alt="Placeholder Image">
+        <figcaption>Example of an embedded image.</figcaption>
+      </figure>
+      <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+      <video width="320" height="180" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Section with a Form -->
+    <section id="form">
+      <h2>Registration Form</h2>
+      <form action="#" method="post" autocomplete="on">
+        <!-- Text input -->
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required><br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" minlength="6" placeholder="Min 6 characters" required><br><br>
+
+        <!-- Readonly field -->
+        <label for="id">User ID:</label>
+        <input type="text" id="id" name="id" value="USR12345" readonly><br><br>
+
+        <!-- Date -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <!-- Number -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="18" max="100" required><br><br>
+
+        <!-- Phone -->
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0712345678" required><br><br>
+
+        <!-- Radio -->
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br><br>
+
+        <!-- Checkbox -->
+        <p>Interests:</p>
+        <input type="checkbox" id="coding" name="interests" value="Coding">
+        <label for="coding">Coding</label>
+        <input type="checkbox" id="sports" name="interests" value="Sports">
+        <label for="sports">Sports</label>
+        <input type="checkbox" id="music" name="interests" value="Music">
+        <label for="music">Music</label><br><br>
+
+        <!-- Select -->
+        <label for="country">Country:</label>
+        <select id="country" name="country" required>
+          <option value="">--Select--</option>
+          <option value="Kenya">Kenya</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option>
+        </select><br><br>
+
+        <!-- Textarea -->
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="30" placeholder="Write something here..."></textarea><br><br>
+
+        <!-- Submit -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Form Project</p>
+  </footer>
+</body>
+</html>
